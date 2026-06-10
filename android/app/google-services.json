@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "362902700319",
+    "project_id": "fairmark-c1a5f",
+    "storage_bucket": "fairmark-c1a5f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362902700319:android:c96ec0d83eeacae1cbf02a",
+        "android_client_info": {
+          "package_name": "com.example.fairmark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcrqnnLNATixGzjR0eo2vagSJmaH5O7OY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
